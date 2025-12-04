@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "882852848298",
+    "project_id": "firebook-aeb2e",
+    "storage_bucket": "firebook-aeb2e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:882852848298:android:363260bc86835aff9da6d3",
+        "android_client_info": {
+          "package_name": "com.example.firebook"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyColWffwMP8uZKKfj9Ty-W0gLB0tm7Smrc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:882852848298:android:200c832c63341d6a9da6d3",
+        "android_client_info": {
+          "package_name": "com.example.newestbookstore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyColWffwMP8uZKKfj9Ty-W0gLB0tm7Smrc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
